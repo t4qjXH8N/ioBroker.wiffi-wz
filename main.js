@@ -20,6 +20,7 @@ const state_extensions = require(__dirname + '/state_extensions.json');
 const net = require('net');  // for opening a socket listener
 const JSONPath = require('jsonpath');
 const request = require('request');
+const { registerUsedResource } = require('./lib/usedResources');
 
 // max buffer size
 const maxBufferSize = 100000; // the buffer should not be bigger than this number to prevent DOS attacks
@@ -250,6 +251,8 @@ function openSocket() {
     server.on('listening', function () {
         adapter.log.info('Server listening on ' + host + ':' + port);
         adapter.setState('info.connection', true);
+        const usedPort = parseInt(port, 10);
+        registerUsedResource(adapter, 'tcpPort', host ? { port: usedPort, bind: host } : { port: usedPort }).catch(() => {});
     });
 
     server.on('error', function (err) {

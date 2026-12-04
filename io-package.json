@@ -79,6 +79,7 @@
       },
       "platform":"Javascript/Node.js",
       "mode":"daemon",
+      "declareUsedResources":true,
       "icon":"wiffi-wz.png",
       "enabled":false,
       "compact":true,
