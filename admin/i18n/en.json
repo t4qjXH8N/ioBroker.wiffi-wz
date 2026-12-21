@@ -1,0 +1,12 @@
+{
+  "Main settings": "Main settings",
+  "Local server IP": "Local server IP",
+  "Address on which the adapter listens for Wiffi JSON data.": "Address on which the adapter listens for Wiffi JSON data.",
+  "Local server port": "Local server port",
+  "Default is 8181. The port must not be exposed to the internet.": "Default is 8181. The port must not be exposed to the internet.",
+  "On save the adapter restarts immediately with the new configuration.": "On save the adapter restarts immediately with the new configuration.",
+  "Wiffi devices": "Wiffi devices",
+  "Wiffi name": "Wiffi name",
+  "Wiffi IP address": "Wiffi IP address",
+  "Wiffi room": "Wiffi room"
+}

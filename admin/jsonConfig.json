@@ -1,0 +1,91 @@
+{
+  "i18n": true,
+  "type": "tabs",
+  "items": {
+    "tabMain": {
+      "type": "panel",
+      "label": "Main settings",
+      "items": {
+        "logo": {
+          "type": "staticImage",
+          "href": "wiffi-wz.png",
+          "newLine": true
+        },
+        "local_server_ip": {
+          "type": "ip",
+          "listenOnAllPorts": true,
+          "onlyIp4": true,
+          "label": "Local server IP",
+          "help": "Address on which the adapter listens for Wiffi JSON data.",
+          "newLine": true,
+          "xs": 12,
+          "sm": 12,
+          "md": 8,
+          "lg": 6,
+          "xl": 6
+        },
+        "local_server_port": {
+          "type": "number",
+          "label": "Local server port",
+          "min": 1,
+          "max": 65535,
+          "help": "Default is 8181. The port must not be exposed to the internet.",
+          "xs": 12,
+          "sm": 12,
+          "md": 4,
+          "lg": 3,
+          "xl": 3
+        },
+        "restartHint": {
+          "type": "staticText",
+          "text": "On save the adapter restarts immediately with the new configuration.",
+          "newLine": true,
+          "xs": 12,
+          "sm": 12,
+          "md": 12,
+          "lg": 12,
+          "xl": 12
+        }
+      }
+    },
+    "tabDevices": {
+      "type": "panel",
+      "label": "Wiffi devices",
+      "items": {
+        "devices": {
+          "type": "table",
+          "label": "Wiffi devices",
+          "newLine": true,
+          "xs": 12,
+          "sm": 12,
+          "md": 12,
+          "lg": 12,
+          "xl": 12,
+          "items": [
+            {
+              "type": "text",
+              "attr": "name",
+              "title": "Wiffi name",
+              "width": "30%",
+              "default": "Wiffi"
+            },
+            {
+              "type": "text",
+              "attr": "ip",
+              "title": "Wiffi IP address",
+              "width": "30%",
+              "default": "0.0.0.0"
+            },
+            {
+              "type": "room",
+              "attr": "room",
+              "title": "Wiffi room",
+              "allowDeactivate": true,
+              "width": "30%"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
