@@ -54,6 +54,7 @@ If this project helped you to reduce developing time, you can give me a cup of c
 ## Changelog
 ### **WORK IN PROGRESS**
 - (crunchip77) Modernized the adapter runtime for current js-controller. Connection state is acknowledged, TCP packets are handled safely, object IDs stay compatible.
+- (crunchip77) Admin settings use jsonConfig. Existing IP, port and device settings stay the same.
 
 #### 2.2.1 (27-Jun-2021)
 - clode cleanup (linting etc. very many thanks to all contributors)

@@ -1,0 +1,12 @@
+{
+  "Address on which the adapter listens for Wiffi JSON data.": "适配器侦听 Wiffi JSON 数据的地址。",
+  "Default is 8181. The port must not be exposed to the internet.": "默认值为 8181。该端口不得暴露于互联网。",
+  "Local server IP": "本地服务器 IP",
+  "Local server port": "本地服务器端口",
+  "Main settings": "主要设置",
+  "On save the adapter restarts immediately with the new configuration.": "保存后，适配器会立即使用新配置重新启动。",
+  "Wiffi IP address": "Wiffi IP 地址",
+  "Wiffi devices": "Wiffi 设备",
+  "Wiffi name": "Wiffi 名称",
+  "Wiffi room": "Wiffi 房间"
+}
